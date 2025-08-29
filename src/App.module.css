@@ -1,0 +1,353 @@
+:global(html, body) {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  color: #333;
+}
+:global(*) {
+  box-sizing: border-box;
+}
+.app {
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+.logoSection {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.logo {
+  width: 32px;
+  height: 32px;
+}
+.brand {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+.navLinks {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+.navLinks a {
+  color: #555;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.navLinks a:hover {
+  color: #000;
+}
+.subscribeBtn {
+  background: #007bff;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  height: 80vh;
+  background: url('/hero-bg.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+.heroContent {
+  position: relative;
+  text-align: center;
+  color: #fff;
+  padding: 0 1rem;
+  max-width: 600px;
+}
+.heroTitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+.heroSubtitle {
+  font-size: 1rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+.heroBtn {
+  background: #fff;
+  color: #007bff;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Why Section */
+.whySection {
+  padding: 4rem 2rem;
+  background: #f9f9f9;
+  text-align: center;
+}
+.whyTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+.whySubtitle {
+  font-size: 0.9rem;
+  color: #666;
+  max-width: 700px;
+  margin: 0 auto 2rem;
+  line-height: 1.5;
+}
+.cardGrid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+.card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+.cardIcon {
+  font-size: 2rem;
+  color: #007bff;
+  margin-bottom: 1rem;
+}
+.cardTitle {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.cardText {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Subscription Highlights */
+.highlights {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+.sectionTitle {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+.checkGrid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  margin-bottom: 2rem;
+}
+.checkItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  justify-content: center;
+  font-weight: 600;
+}
+.checkIcon {
+  color: #28a745;
+}
+
+/* Plans */
+.plans {
+  padding: 4rem 2rem;
+  background: #fff;
+  text-align: center;
+}
+.planCard {
+  max-width: 320px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+}
+.planName {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.planPrice {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.planPrice span {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #666;
+}
+.planFeatures {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+  text-align: left;
+}
+.planFeatures li {
+  margin: 0.5rem 0;
+}
+.subscribeNow {
+  background: #007bff;
+  color: #fff;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 4px;
+  width: 100%;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+.planNote {
+  font-size: 0.8rem;
+  color: #666;
+}
+
+/* Testimonials */
+.testimonials {
+  padding: 4rem 2rem;
+  background: #f9f9f9;
+  text-align: center;
+}
+.testGrid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+.testimonialCard,
+.partnerCard {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+.testQuote {
+  font-style: italic;
+  margin-bottom: 0.5rem;
+}
+.testAuthor {
+  font-weight: 600;
+}
+.testStars {
+  color: #ffc107;
+  margin-top: 0.5rem;
+}
+.partnerLogo {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Final CTA + Lead Form */
+.finalCta {
+  padding: 4rem 2rem;
+  text-align: center;
+  background: #fff;
+}
+.finalTitle {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.finalBtns {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+.primaryBtn {
+  background: #007bff;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.secondaryBtn {
+  background: #ffc107;
+  color: #333;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.leadForm {
+  display: grid;
+  gap: 1rem;
+  max-width: 360px;
+  margin: 0 auto;
+}
+.leadForm input {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+.formBtn {
+  background: #007bff;
+  color: #fff;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Footer */
+.footer {
+  padding: 2rem 1rem;
+  background: #fff;
+  text-align: center;
+  font-size: 0.875rem;
+  color: #666;
+}
+.footerNav {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+.footerNav a {
+  color: #666;
+  text-decoration: none;
+  font-weight: 500;
+}
+.footerSocial {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+.footerSocial img {
+  width: 24px;
+  height: 24px;
+}
